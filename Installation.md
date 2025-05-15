@@ -6,9 +6,11 @@ Visual Studio Code(VSCode) 란 MS에서 Electron 프레임워크를 기반으로
 
 ### VSCode 설치 및 세팅
 
-TiCLE을 개발하기 위해선 다양한 Extension들을 설치해주어야 합니다. 한백전자에서는 이러한 불편함을 해소시키기 위해 Windows VSCode 및 여러 편리한 개발환경들을 자동으로 설정해주는 스크립트를 제공합니다. 설치하는 방법은 다음과 같습니다.
+상술하였듯 VSCode 편집기를 IDE로 사용하기 위해선 다양한 Extension들을 설치해주고 직접 설정해주어야 하는 불편함이 있습니다. 한백전자에서는 이러한 불편함을 해소시키기 위해 Windows에서 VSCode 및 pwsh 등 여러 편리한 개발환경들을 자동으로 설치해주는 스크립트를 제공합니다. 설치하는 방법은 다음과 같습니다.
 
-1. 위 링크에 접속한 후 배치파일들을 다운로드 받습니다.
+1. 위 링크에 접속한 후  cmd 파일들을 모두 다운로드 받습니다.
+
+[cmd files](https://github.com/hanback-lab/TiCLE/tree/main/tools)
 
 2. 파일 탐색기를 열어 배치파일을 설치한 위치로 이동한 뒤, 탐색기 주소창에 'cmd' 라고 입력하여 명령 프롬프트 창을 띄웁니다.
 
@@ -39,14 +41,6 @@ C:\VSCode\
 ```
 
 Code.exe 파일을 실행시켜 VSCode를 실행시킵니다.
-
-## Raspberry Pi Pico 2 W
-
-Raspberry Pi Pico 2 W란 라즈베리파이 재단에서 출시한 차세대 마이크로컨트롤러 보드입니다. 주변장치 제어를 위한 GPIO, PWM 등 기본 기능이 포함됨과 동시에, 2.4GHz 802.11n 무선 LAN 및 블루투스 5.2를 통해 스마트 프로젝트 개발에 있어 막강한 능력을 지니고 있습니다. Raspberry Pi Pico 2 W 보드는 RP2350 칩을 탑재하여 빠른 속도와 MicroPython을 기용함으로써 유연한 기능성을 가지고 있습니다.
-
-자세한 칩 스펙은 다음 사이트를 참조해주세요.
-
-[RP2350 스펙](https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf)
 
 ## upyboard
 
