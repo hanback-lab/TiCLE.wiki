@@ -113,9 +113,9 @@ upy ls lib
 
 <img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_ls_lib.png" width="25%" />
 
-<br>
+<br><br>
 
-### Hello World!
+## Hello World!
 
 다음은 micropython 프로그램을 작성하고 Pico에 업로드하는 실습입니다. 
 
@@ -124,7 +124,8 @@ upy ls lib
 <img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/create_file.png" width="40%" />   
 <br>
 <img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/create_file_set_name.png" width="40%" />
-<br>
+<br><br>
+
 
 파일을 아래와 같이 작성합니다.
 
@@ -133,15 +134,18 @@ for i in range(10):
     print("Hello World!", str(i))
 ```
 
+<br>
+
 다음 명령어로 프로그램을 업로드 합니다.
 
 ```
 upy put main.py
 ```
 
-<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/create_file_set_name.png" width="25%" />
-<br>
+<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_put.png" width="25%" />
+
+<br><br>
 
 다음 명령어로 repl을 연 다음, Ctrl+D를 눌러 soft reset을 한 뒤, 프로그램 동작 결과를 확인합니다.
 
-<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_repl_and_run2.png" width="30%" />
+<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_repl_and_run2.png" width="35%" />
