@@ -47,7 +47,7 @@ pl = ticle.PixelLed(7, 10)
 pl.on(pl.RED)
 ```
 
-VSCode 상에 터미널로 이동하여 아래와 같이 명령어를 입력합니다.
+VSCode 상에 터미널로 이동하여 아래와 같이 명령어를 입력하면, 전체 모듈에 빨간 불이 켜진 것을 확인할 수 있습니다.
 
 ```
 upy run <저장한 파일>.py
@@ -83,4 +83,10 @@ import ticle
 sm = ticle.ServoMotor(6, 50)  # Pin 번호, Frequency
 
 sm.angle(30)
+```
+
+VSCode 상에 터미널로 이동하여 아래와 같이 명령어를 입력하면, 모터가 30도로 회전한 것을 확인할 수 있습니다.
+
+```
+upy run <저장한 파일>.py
 ```
