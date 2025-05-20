@@ -11,7 +11,7 @@ import ticle
 
 아래 문서들은 TiCLE API의 기본 사용 방법 및 간단한 예제만 작성하였습니다. 좀 더 자세한 예제는 아래 링크에서 확인하실 수 있습니다.
 
-https://github.com/hanback-lab/TiCLE/examples/ticle/
+https://github.com/hanback-lab/TiCLE/tree/main/examples/
 
 ## help
 
