@@ -10,7 +10,7 @@ Visual Studio Code(VSCode) 란 MS에서 Electron 프레임워크를 기반으로
 
 1. 위 링크에 접속한 후  cmd 파일들을 모두 다운로드 받습니다.
 
-[cmd files](https://github.com/hanback-lab/TiCLE/tree/main/tools)
+&nbsp; [cmd files](https://github.com/hanback-lab/TiCLE/tree/main/tools)
 
 2. 파일 탐색기를 열어 배치파일을 설치한 위치로 이동한 뒤, 탐색기 주소창에 'cmd' 라고 입력하여 명령 프롬프트 창을 띄웁니다.
 
@@ -141,5 +141,9 @@ upy put main.py
 <br><br>
 
 다음 명령어로 repl을 연 다음, Ctrl+D를 눌러 soft reset을 한 뒤, 프로그램 동작 결과를 확인합니다.
+
+```
+upy repl
+```
 
 <img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_repl_and_run2.png" width="35%" />
