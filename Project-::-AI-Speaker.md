@@ -138,7 +138,7 @@ upy put btaudioamp.py
 # bt_ex.py
 from btaudioamp import BtAudioAmp
 
-bt = BtAudioAmp(mode=6, scan=7, down=27, up=11)
+bt = BtAudioAmp(mode=22, scan=26, down=27, up=28)
 is_play = True
 
 msg = """Bluetooth Audio Amplifier Control
@@ -417,6 +417,10 @@ def parse_command(text):
             option = 'next'
         elif '이전' in text or '앞' in text:
             option = 'prev'
+        elif '일시정지' in text or '정지' in text:
+            option = 'pause'
+        elif '재생' in text or '다시' in text:
+            option = 'resume'
 
     # ===== SPECIAL CASE: 무드등 언급만 =====
     elif '무드등' in text:
@@ -495,7 +499,7 @@ upy ticle.py
 
 ```
 # Terminal 2
-python3 speech.py
+python speech.py
 ```
 
 이 후, 원하는 동작을 음성으로 말하여 스피커 기능을 제어해봅니다.
