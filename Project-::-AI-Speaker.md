@@ -248,7 +248,7 @@ do_act = False
 global bt
 bt = BtAudioAmp(mode=22, scan=26, down=27, up=28)
 global is_play
-is_play = False
+is_play = True
 
 def on_message(topic, msg, retained, duplicate):
     topic = topic.decode()
