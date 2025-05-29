@@ -142,7 +142,7 @@ import utime
 p = machine.Pin(2, machine.Pin.IN, machine.Pin.PULL_DOWN)
 
 while True:
-    if p.value() == 0:
+    if p.value() == 1:
         print("You pressed")
-        utime.sleep(0.1)
+        utime.sleep(0.3)
 ```
