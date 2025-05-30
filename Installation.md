@@ -8,9 +8,11 @@ Visual Studio Code(VSCode) 란 MS에서 Electron 프레임워크를 기반으로
 
 상술하였듯 VSCode 편집기를 IDE로 사용하기 위해선 다양한 Extension들을 설치해주고 직접 설정해주어야 하는 불편함이 있습니다. 한백전자에서는 이러한 불편함을 해소시키기 위해 Windows에서 VSCode 및 pwsh 등 여러 편리한 개발환경들을 자동으로 설치해주는 스크립트를 제공합니다. 설치하는 방법은 다음과 같습니다.
 
-1. 위 링크에 접속한 후 설치에 필요한 zip 파일을 다운로드 받습니다.그 후, 압축을 해제합니다.
+1. 위 링크에 접속한 후 설치에 필요한 zip 파일을 다운로드 받습니다. 그 후, 압축을 해제합니다.
 
-&nbsp; [cmd files](https://github.com/hanback-lab/TiCLE/tree/main/tools)
+<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/download_guide.png" width=100%>
+
+&nbsp; [Installation files](https://github.com/hanback-lab/TiCLE/blob/main/tools/Environment_Install.zip)
 
 2. 파일 탐색기를 열어 배치파일을 설치한 위치로 이동한 뒤, 탐색기 주소창에 'cmd' 라고 입력하여 명령 프롬프트 창을 띄웁니다.
 
