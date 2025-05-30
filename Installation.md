@@ -52,6 +52,7 @@ upyboard 파이썬 패키지는 TiCLE 장비의 Pico 보드를 편리하게 다�
 VSCode의 터미널을 열어 다음 명령어를 입력합니다.
 
 ```
+pip install build setuptools wheel
 pip install upyboard
 ```
 
