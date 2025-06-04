@@ -57,7 +57,7 @@ for i in range(255):
 터미널에 다음 명령어로 프로그램을 실행시킵니다.
 
 ```
-upy put rainbow.py
+upy run rainbow.py
 ```
 
 ## Switch Control 
