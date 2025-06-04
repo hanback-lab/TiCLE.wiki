@@ -7,14 +7,6 @@ TiCLE 라이브러리란 TiCLE 장비 및 주로 사용하는 주변장치들에
 import ticle
 ```
 
-## MicroPython
-
-TiCLE 보드는 Raspberry Pi 공식 micropython 펌웨어를 커스터마이징한 펌웨어가 내장되어 있기에, 일반적인 Micropython 문법 및 패키지를 사용하여도 완벽하게 호환되어 사용할 수 있습니다.
-
-자세한 Micropython 문법에 대해선 아래 링크를 참조해주세요.
-
-https://docs.micropython.org/en/latest/rp2/quickref.html
-
 ## examples
 
 아래 문서들은 TiCLE API의 기본 사용 방법 및 간단한 예제만 작성하였습니다. 좀 더 자세한 예제는 아래 링크에서 확인하실 수 있습니다.
