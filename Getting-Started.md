@@ -35,7 +35,7 @@ TiCLE의 개발환경은 현존하는 가장 막강한 편집기 Visual Studio C
 
 <img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/ticle_rgb_led.png" width=25%>
 
-위 사진처럼 TiCLE 우측 중단에 RGB LED가 설치되어 있고, Raspberry Pi Pico 보드의 GP0번에 연결되어 있습니다. TiCLE SDK의 `ticle.PixelLed` 를 활용하여 이 RGB LED를 제어합니다.
+위 사진처럼 TiCLE 우측 중단에 RGB LED가 설치되어 있고, Raspberry Pi Pico 보드의 GP0번에 연결되어 있습니다. [TiCLE SDK](https://github.com/hanback-lab/TiCLE/wiki/TiCLE-API)의 `ticle.PixelLed` 를 활용하여 이 RGB LED를 제어합니다.
 
 ```python
 # rainbow.py
