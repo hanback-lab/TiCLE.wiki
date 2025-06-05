@@ -9,7 +9,7 @@ TiCLE RP2350이 탑재된 Raspberry Pi Pico 2 W 확장 보드입니다. 안정�
 - **강력한 MCU 보드 기반** : 탑재된 Raspberry Pi Pico 2 W 보드는 강력한 칩 RP2350이 탑재된 고성능 MCU 보드. 더 자세한 사양은 [이 링크](https://www.raspberrypi.com/documentation/microcontrollers/pico-series.html)를 참조
 - **소프트웨어 지원** : 사용하기 쉬우면서 강력한 기능을 가진 SDK 제공 및 지원
 - **IO 확장** : 총 16개의 GPIO 핀 및 5V, 3.3V, GND 각각 6핀 확장 추가 제공
-- **안정적인 전력 공급** : 각 GPIO 핀 및 전원 확장 핀에 안정적인 전력이 공급 보장
+- **안정적인 전력 공급** : 각 GPIO 핀 및 전원 확장 핀에 안정적인 전력 공급 보장
 - **CAN 통신 핀 제공** :  CAN 통신을 이용하여 다수의 주변장치 제어 가능
 - **기본 탑재된 주변장치** : TiCLE 보드 위에 RGB LED, Switch, IMU 장치 탑재
 
