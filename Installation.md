@@ -126,26 +126,15 @@ upy ls lib
 파일을 아래와 같이 작성합니다.
 
 ```python
-for i in range(10):
-    print("Hello World!", str(i))
+print("Hello World!")
 ```
 
 <br>
 
-다음 명령어로 프로그램을 업로드 합니다.
+다음 명령어로 프로그램 동작 결과를 확인합니다.
 
 ```
-upy put main.py
+upy run main.py
 ```
 
-<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_put.png" width="25%" />
-
-<br><br>
-
-다음 명령어로 repl을 연 다음, Ctrl+D를 눌러 soft reset을 한 뒤, 프로그램 동작 결과를 확인합니다.
-
-```
-upy repl
-```
-
-<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_repl_and_run2.png" width="35%" />
+<img src="https://github.com/hanback-lab/TiCLE/blob/main/pictures/upy_run.png" width="35%" />
